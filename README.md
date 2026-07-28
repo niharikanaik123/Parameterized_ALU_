@@ -94,4 +94,4 @@ This project helped me understand:
 
 **Niharika Naik**
 
-PGCP-VLSI | RTL Design | Digital Design | Verification Enthusiast
+PGCP-VLSI | RTL Design | Digital Design | VLSI Enthusiast
